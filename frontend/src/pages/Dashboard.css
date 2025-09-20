@@ -1,0 +1,23 @@
+.sweet-card {
+  border: 2px solid #ff8c00;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff3e0;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.sweet-card:hover {
+  transform: scale(1.05);
+}
+.sweet-card button {
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.sweet-card button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
